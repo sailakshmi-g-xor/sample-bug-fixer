@@ -1,0 +1,4 @@
+interface:
+  display_name: GitHub Bug Fixer
+  short_description: Detect bugs, apply fixes and create PRs
+  badge_color: blue
