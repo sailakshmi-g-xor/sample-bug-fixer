@@ -1,0 +1,25 @@
+# Bug Patterns
+
+## Runtime Errors
+
+- IndexError
+- KeyError
+- TypeError
+- ZeroDivisionError
+
+## Logic Errors
+
+- Wrong condition
+- Wrong arithmetic
+- Incorrect loops
+
+## Security Issues
+
+- SQL Injection
+- Command Injection
+- Hardcoded Secrets
+
+## Performance
+
+- Nested loops
+- N+1 Queries
